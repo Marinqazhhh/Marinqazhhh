@@ -1,22 +1,42 @@
 # Yuanhao Ma
 
-M.Sc. student in Computational Modeling and Simulation at **TU Dresden** · Visual Computing
+**Computational Modeling and Simulation · TU Dresden**  
+M.Sc. student in the Visual Computing track. B.Sc. in Artificial Intelligence from South-Central Minzu University.
 
-I study how simulation results change with the assumptions behind them. In my current braking experiment, a 25 ms change in the sensor period separates a stop with 43 cm to spare from a collision.
+I study how modeling choices affect decisions. In one two-car braking scenario, sampling every 100 ms left **43 cm** between the vehicles. At 125 ms they collided. The actuator delay was the same in both runs.
 
-### Selected projects
+## Featured Projects
 
-**[BrakeLab](https://github.com/Marinqazhhh/BrakeLab) · Longitudinal vehicle simulation**  
-A two-car model separates sensor timing, actuator delay and first contact. In 510 matched synthetic scenarios, raising the time-to-collision threshold from 1.5 s to 2.5 s reduced contacts from 263 to 112. It also triggered braking in 12 additional cases where coasting would have avoided contact throughout the simulated window.  
+**[BrakeLab](https://github.com/Marinqazhhh/BrakeLab) · Vehicle simulation**  
+Across 510 matched synthetic scenarios, raising the time-to-collision threshold from 1.5 s to 2.5 s reduced contacts from 263 to 112. The earlier policy also braked in 12 additional cases where coasting would have avoided contact throughout the simulated window.  
 [Timing experiment](https://github.com/Marinqazhhh/BrakeLab/blob/main/results/sampling.svg) · [Model and assumptions](https://github.com/Marinqazhhh/BrakeLab/blob/main/METHODS.md)
 
-**[Undergraduate thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Knowledge graphs**  
-My 2024 thesis modeled authors, literary works and Chinese textbooks in Neo4j. The 2026 reconstruction demonstrates how joining by title invents links between authors and books, and how stable identifiers prevent that error.
+| Project | Question and result |
+| --- | --- |
+| [Undergraduate thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Neo4j | What happens when two works share a title? A 2026 reconstruction of my 2024 thesis shows how stable identifiers prevent false links between authors and textbooks. |
+| [PacingLab](https://github.com/Marinqazhhh/PacingLab) · Robust optimization | On a simulated 8 km course, a cyclist could meet both work limits in five wind conditions by giving up 7.33 seconds in calm air. [Wind sensitivity](https://github.com/Marinqazhhh/PacingLab/blob/main/results/wind.svg) |
 
-**[PacingLab](https://github.com/Marinqazhhh/PacingLab) · Optimization under uncertain wind**  
-A decision before an 8 km time trial. In a synthetic rider model, a single pacing plan stayed feasible across five wind conditions at a cost of 7.33 seconds in calm air. [Explore the trade-off](https://github.com/Marinqazhhh/PacingLab/blob/main/results/wind.svg).
+## Research & Innovation
 
-### Selected publication
+**Style-controlled Chinese poetry generation · Project lead**  
+Undergraduate Innovation Training Program (大创). I led the team and worked with the algorithm engineer on model development and implementation. The project explored mutual information as a way to guide the style of generated poems.
+
+**Image restoration and super-resolution · Project lead**  
+Undergraduate Innovation Training Program (大创). I led the project through its midterm review and presented our approach to restoring low-resolution images before face recognition.
+
+**Smart agriculture · Team lead**  
+9th China International “Internet+” College Students Innovation and Entrepreneurship Competition (互联网+). I led the team proposal for a farm management system combining remote sensor readings, video and PaddlePaddle-based analysis.
+
+## Publications
 
 Haijie Hu, **Yuanhao Ma**, and Ziyu Zhou. [Short-Term PM2.5 Concentration Prediction Based on CEEMD and LSTM Model](https://doi.org/10.1109/AIARS59518.2023.00023). AIARS 2023, pp. 82–86.
 
+## Intellectual Property
+
+- **Software copyright** · Joint copyright holder, *Deep Learning Platform for Displaying Multiple Forms of Poetry*, v1.0. Registered in China in 2022.
+- **Patent application** · Co-inventor listed on a Chinese invention patent application for answer extraction using subject knowledge networks, filed in 2022.
+
+## Honors & Awards
+
+- **Grand Prize** · 4th National Foreign Language Proficiency Competition for College Students, English track.
+- **Merit Award** · 28th Translation & Interpreting Contest of Hubei Province, preliminary round, written translation, English Group A for non-majors.

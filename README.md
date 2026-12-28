@@ -5,28 +5,40 @@ M.Sc. student in the Visual Computing track. B.Sc. in Artificial Intelligence.
 
 ## Featured Projects
 
-**[BrakeLab](https://github.com/Marinqazhhh/BrakeLab) · Vehicle simulation**  
-Across 510 matched synthetic scenarios, raising the time-to-collision threshold from 1.5 s to 2.5 s reduced contacts from 263 to 112. The earlier policy also braked in 12 additional cases where coasting would have avoided contact throughout the simulated window.  
-[Timing experiment](https://github.com/Marinqazhhh/BrakeLab/blob/main/results/sampling.svg) · [Model and assumptions](https://github.com/Marinqazhhh/BrakeLab/blob/main/METHODS.md)
+**[BrakeLab](https://github.com/Marinqazhhh/BrakeLab) · Vehicle Simulation**  
+I tested automatic emergency braking across 510 synthetic scenarios. Raising the time-to-collision threshold from 1.5 to 2.5 seconds reduced collisions from 263 to 112 but triggered braking in 12 additional cases where coasting would have avoided contact.  
+[Timing Experiment](https://github.com/Marinqazhhh/BrakeLab/blob/main/results/sampling.svg) · [Model & Assumptions](https://github.com/Marinqazhhh/BrakeLab/blob/main/METHODS.md)
 
-| Project | Question and result |
-| --- | --- |
-| [Undergraduate thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Neo4j | What happens when two works share a title? A reconstruction of my thesis shows how stable identifiers prevent false links between authors and textbooks. |
-| [PacingLab](https://github.com/Marinqazhhh/PacingLab) · Robust optimization | On a simulated 8 km course, a cyclist could meet both work limits in five wind conditions by giving up 7.33 seconds in calm air. [Wind sensitivity](https://github.com/Marinqazhhh/PacingLab/blob/main/results/wind.svg) |
+**[Undergraduate Thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Knowledge Graphs**  
+I built a knowledge graph for Chinese language textbooks using Python and Neo4j. A reconstruction shows how stable identifiers keep two poems with the same title linked to the correct authors.  
+[Graph Implementation](https://github.com/Marinqazhhh/Undergraduate-Thesis/blob/main/graph.py) · [Cypher Queries](https://github.com/Marinqazhhh/Undergraduate-Thesis/blob/main/cypher/demo.cypher)
+
+**[PacingLab](https://github.com/Marinqazhhh/PacingLab) · Robust Optimization**  
+I evaluated 130,321 cycling strategies per rider on a simulated 8 km course. For the time-trial rider, sacrificing 7.33 seconds in calm air kept the plan within both energy limits across five wind conditions.  
+[Wind Sensitivity](https://github.com/Marinqazhhh/PacingLab/blob/main/results/wind.svg) · [Optimization Algorithm](https://github.com/Marinqazhhh/PacingLab/blob/main/robust.py)
 
 ## Research & Innovation
 
-**[PoetryGen · Style-controlled Chinese poetry generation](https://github.com/Marinqazhhh/PoetryGen) · Project lead**  
-Undergraduate Innovation Training Program (大创). I led the algorithm work on Chinese verse generation, exploring how mutual information can guide poetic style. The public study pairs [archived validation curves](https://github.com/Marinqazhhh/PoetryGen/blob/main/results/perplexity.svg) with a new, runnable experiment in style selection.
+I led two projects selected by South-Central Minzu University under China’s nationwide [Innovation and Entrepreneurship Training Program for College Students](https://www.scuec.edu.cn/cxcy/info/1012/2068.htm).
 
-**[VisionRestore · Image restoration and super-resolution](https://github.com/Marinqazhhh/VisionRestore) · Project lead**  
-Undergraduate Innovation Training Program (大创). I led the algorithm work on restoring low-resolution images before recognition. A [follow-up benchmark](https://github.com/Marinqazhhh/VisionRestore/blob/main/results/noise.svg) compares four methods on 66 synthetic inputs and shows when matching the noisy input more closely reduces reconstruction quality.
+**[PoetryGen](https://github.com/Marinqazhhh/PoetryGen) · Project Lead & Algorithm Development**  
+I explored how mutual information and working-memory models could guide the style of Chinese verse while preserving its subject. The repository pairs original training curves with a new experiment in selecting lines by style.  
+[Training Analysis](https://github.com/Marinqazhhh/PoetryGen/blob/main/results/perplexity.svg) · [Technical Overview](https://github.com/Marinqazhhh/PoetryGen/blob/main/PROJECT.md)
 
-**Smart agriculture · Team lead**  
-9th China International “Internet+” College Students Innovation and Entrepreneurship Competition (互联网+). I led the team proposal for a farm management system combining remote sensor readings, video and PaddlePaddle-based analysis.
+**[VisionRestore](https://github.com/Marinqazhhh/VisionRestore) · Project Lead & Algorithm Development**  
+I developed image restoration and super-resolution algorithms to improve video frames for face recognition. In a follow-up benchmark, I compared four reconstruction methods on 66 synthetic inputs.  
+[Experimental Results](https://github.com/Marinqazhhh/VisionRestore/blob/main/results/noise.svg) · [Technical Overview](https://github.com/Marinqazhhh/VisionRestore/blob/main/PROJECT.md)
 
-**Administrative Lead · Algorithms Group**  
-New Thread, School of Computer Science Innovation Lab · Jun 2021 – Jun 2022
+**[Smart Agriculture](https://en.tju.edu.cn/info/1010/7028.htm) · Team Lead**  
+I led a team proposal for the China International College Students’ Innovation Competition (2023). We designed a farm management system combining IoT sensor readings with PaddlePaddle-based video analysis.  
+[Internet+ Competition Announcement](https://www.moe.gov.cn/srcsite/A08/s5672/202305/t20230530_1061991.html) · [2023 Competition Overview](https://en.moe.gov.cn/news/press_releases/202312/t20231212_1094312.html)
+
+## Leadership & Academic Activities
+
+**[NewThread Innovation Lab](https://www.new-thread.com/) · Algorithms Group**  
+*Administrative Lead · Jun 2021 – Jun 2022*  
+I coordinated the Algorithms Group at NewThread, a student-led technology lab founded in 2009 at South-Central Minzu University.  
+[Lab Website](https://www.new-thread.com/) · [University Profile](https://www.scuec.edu.cn/jky/info/1158/4793.htm)
 
 ## Publications
 

@@ -1,4 +1,4 @@
-# Yuanhao Ma
+# Yohan Ma
 
 **Computational Modeling and Simulation · TU Dresden**  
 M.Sc. student in the Visual Computing track. B.Sc. in Artificial Intelligence.

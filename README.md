@@ -19,14 +19,12 @@ I evaluated 130,321 cycling strategies per rider on a simulated 8 km course. For
 
 ## Research & Innovation
 
-I led two projects selected by South-Central Minzu University under China’s nationwide [Innovation and Entrepreneurship Training Program for College Students](https://www.scuec.edu.cn/cxcy/info/1012/2068.htm).
-
 **[PoetryGen](https://github.com/Marinqazhhh/PoetryGen) · Project Lead & Algorithm Development**  
-I explored how mutual information and working-memory models could guide the style of Chinese verse while preserving its subject. The repository pairs original training curves with a new experiment in selecting lines by style.  
+I explored how mutual information and working-memory models could guide the style of Chinese verse while preserving its subject. The repository pairs original training curves with a new experiment in selecting lines by style. (China Innovation and Entrepreneurship Training Program)  
 [Training Analysis](https://github.com/Marinqazhhh/PoetryGen/blob/main/results/perplexity.svg) · [Technical Overview](https://github.com/Marinqazhhh/PoetryGen/blob/main/PROJECT.md)
 
 **[VisionRestore](https://github.com/Marinqazhhh/VisionRestore) · Project Lead & Algorithm Development**  
-I developed image restoration and super-resolution algorithms to improve video frames for face recognition. In a follow-up benchmark, I compared four reconstruction methods on 66 synthetic inputs.  
+I developed image restoration and super-resolution algorithms to improve video frames for face recognition. In a follow-up benchmark, I compared four reconstruction methods on 66 synthetic inputs. (China Innovation and Entrepreneurship Training Program)  
 [Experimental Results](https://github.com/Marinqazhhh/VisionRestore/blob/main/results/noise.svg) · [Technical Overview](https://github.com/Marinqazhhh/VisionRestore/blob/main/PROJECT.md)
 
 **[Smart Agriculture](https://en.tju.edu.cn/info/1010/7028.htm) · Team Lead**  
@@ -35,10 +33,10 @@ I led a team proposal for the China International College Students’ Innovation
 
 ## Leadership & Academic Activities
 
-**[NewThread Innovation Lab](https://www.new-thread.com/) · Algorithms Group**  
+**[New Thread Lab](https://www.new-thread.com/) · Algorithms Group**  
 *Administrative Lead · Jun 2021 – Jun 2022*  
-I coordinated the Algorithms Group at NewThread, a student-led technology lab founded in 2009 at South-Central Minzu University.  
-[Lab Website](https://www.new-thread.com/) · [University Profile](https://www.scuec.edu.cn/jky/info/1158/4793.htm)
+Served as the administrative lead of the Algorithms Group, combining organizational leadership with hands-on algorithm development and student innovation projects.  
+[Official Website](https://www.new-thread.com/) · [Team Profile](https://www.new-thread.com/team)
 
 ## Publications
 

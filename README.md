@@ -26,7 +26,7 @@ Undergraduate Innovation Training Program (大创). I led the project through it
 9th China International “Internet+” College Students Innovation and Entrepreneurship Competition (互联网+). I led the team proposal for a farm management system combining remote sensor readings, video and PaddlePaddle-based analysis.
 
 **Administrative Lead · Algorithms Group**  
-Xinsilu Team (新思路), School of Computer Science Innovation Lab · Jun 2021 – Jun 2022
+New Thread, School of Computer Science Innovation Lab · Jun 2021 – Jun 2022
 
 ## Publications
 

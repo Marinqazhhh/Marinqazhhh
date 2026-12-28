@@ -3,8 +3,6 @@
 **Computational Modeling and Simulation · TU Dresden**  
 M.Sc. student in the Visual Computing track. B.Sc. in Artificial Intelligence.
 
-
-
 ## Featured Projects
 
 **[BrakeLab](https://github.com/Marinqazhhh/BrakeLab) · Vehicle simulation**  
@@ -13,7 +11,7 @@ Across 510 matched synthetic scenarios, raising the time-to-collision threshold 
 
 | Project | Question and result |
 | --- | --- |
-| [Undergraduate thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Neo4j | What happens when two works share a title? A  reconstruction of my  thesis shows how stable identifiers prevent false links between authors and textbooks. |
+| [Undergraduate thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Neo4j | What happens when two works share a title? A reconstruction of my thesis shows how stable identifiers prevent false links between authors and textbooks. |
 | [PacingLab](https://github.com/Marinqazhhh/PacingLab) · Robust optimization | On a simulated 8 km course, a cyclist could meet both work limits in five wind conditions by giving up 7.33 seconds in calm air. [Wind sensitivity](https://github.com/Marinqazhhh/PacingLab/blob/main/results/wind.svg) |
 
 ## Research & Innovation
@@ -26,6 +24,9 @@ Undergraduate Innovation Training Program (大创). I led the project through it
 
 **Smart agriculture · Team lead**  
 9th China International “Internet+” College Students Innovation and Entrepreneurship Competition (互联网+). I led the team proposal for a farm management system combining remote sensor readings, video and PaddlePaddle-based analysis.
+
+**Administrative Lead · Algorithms Group**  
+Xinsilu Team (新思路), School of Computer Science Innovation Lab · Jun 2021 – Jun 2022
 
 ## Publications
 

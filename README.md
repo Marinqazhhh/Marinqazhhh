@@ -16,11 +16,11 @@ Across 510 matched synthetic scenarios, raising the time-to-collision threshold 
 
 ## Research & Innovation
 
-**Style-controlled Chinese poetry generation · Project lead**  
-Undergraduate Innovation Training Program (大创). I led the team and worked with the algorithm engineer on model development and implementation. The project explored mutual information as a way to guide the style of generated poems.
+**[PoetryGen · Style-controlled Chinese poetry generation](https://github.com/Marinqazhhh/PoetryGen) · Project lead**  
+Undergraduate Innovation Training Program (大创). I led the algorithm work on Chinese verse generation, exploring how mutual information can guide poetic style. The public study pairs [archived validation curves](https://github.com/Marinqazhhh/PoetryGen/blob/main/results/perplexity.svg) with a new, runnable experiment in style selection.
 
-**Image restoration and super-resolution · Project lead**  
-Undergraduate Innovation Training Program (大创). I led the project through its midterm review and presented our approach to restoring low-resolution images before face recognition.
+**[VisionRestore · Image restoration and super-resolution](https://github.com/Marinqazhhh/VisionRestore) · Project lead**  
+Undergraduate Innovation Training Program (大创). I led the algorithm work on restoring low-resolution images before recognition. A [follow-up benchmark](https://github.com/Marinqazhhh/VisionRestore/blob/main/results/noise.svg) compares four methods on 66 synthetic inputs and shows when matching the noisy input more closely reduces reconstruction quality.
 
 **Smart agriculture · Team lead**  
 9th China International “Internet+” College Students Innovation and Entrepreneurship Competition (互联网+). I led the team proposal for a farm management system combining remote sensor readings, video and PaddlePaddle-based analysis.

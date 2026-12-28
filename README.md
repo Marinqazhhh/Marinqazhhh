@@ -13,7 +13,7 @@ Across 510 matched synthetic scenarios, raising the time-to-collision threshold 
 
 | Project | Question and result |
 | --- | --- |
-| [Undergraduate thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Neo4j | What happens when two works share a title? A 2026 reconstruction of my 2024 thesis shows how stable identifiers prevent false links between authors and textbooks. |
+| [Undergraduate thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Neo4j | What happens when two works share a title? A  reconstruction of my  thesis shows how stable identifiers prevent false links between authors and textbooks. |
 | [PacingLab](https://github.com/Marinqazhhh/PacingLab) · Robust optimization | On a simulated 8 km course, a cyclist could meet both work limits in five wind conditions by giving up 7.33 seconds in calm air. [Wind sensitivity](https://github.com/Marinqazhhh/PacingLab/blob/main/results/wind.svg) |
 
 ## Research & Innovation

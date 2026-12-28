@@ -1,7 +1,7 @@
 # Yuanhao Ma
 
 **Computational Modeling and Simulation · TU Dresden**  
-M.Sc. student in the Visual Computing track. B.Sc. in Artificial Intelligence from South-Central Minzu University.
+M.Sc. student in the Visual Computing track. B.Sc. in Artificial Intelligence.
 
 I study how modeling choices affect decisions. In one two-car braking scenario, sampling every 100 ms left **43 cm** between the vehicles. At 125 ms they collided. The actuator delay was the same in both runs.
 
@@ -36,7 +36,4 @@ Haijie Hu, **Yuanhao Ma**, and Ziyu Zhou. [Short-Term PM2.5 Concentration Predic
 - **Software copyright** · Joint copyright holder, *Deep Learning Platform for Displaying Multiple Forms of Poetry*, v1.0. Registered in China in 2022.
 - **Patent application** · Co-inventor listed on a Chinese invention patent application for answer extraction using subject knowledge networks, filed in 2022.
 
-## Honors & Awards
 
-- **Grand Prize** · 4th National Foreign Language Proficiency Competition for College Students, English track.
-- **Merit Award** · 28th Translation & Interpreting Contest of Hubei Province, preliminary round, written translation, English Group A for non-majors.

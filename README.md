@@ -3,7 +3,7 @@
 **Computational Modeling and Simulation · TU Dresden**  
 M.Sc. student in the Visual Computing track. B.Sc. in Artificial Intelligence.
 
-I study how modeling choices affect decisions. In one two-car braking scenario, sampling every 100 ms left **43 cm** between the vehicles. At 125 ms they collided. The actuator delay was the same in both runs.
+
 
 ## Featured Projects
 

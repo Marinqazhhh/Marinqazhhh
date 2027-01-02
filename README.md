@@ -9,6 +9,14 @@ M.Sc. student in the Visual Computing track. B.Sc. in Artificial Intelligence.
 I tested automatic emergency braking across 510 synthetic scenarios. Raising the time-to-collision threshold from 1.5 to 2.5 seconds reduced collisions from 263 to 112 but triggered braking in 12 additional cases where coasting would have avoided contact.  
 [Timing Experiment](https://github.com/Marinqazhhh/BrakeLab/blob/main/results/sampling.svg) · [Model & Assumptions](https://github.com/Marinqazhhh/BrakeLab/blob/main/METHODS.md)
 
+**[UN R157 Cut-in](https://github.com/Marinqazhhh/BrakeLab/blob/main/reproductions/alks.md) · OpenSCENARIO Reproduction**  
+I reproduced BMW’s cut-in scenario in esmini. Accounting for vehicle length put the predicted lane-change trigger at 9.10 s, matching the event log.  
+[Replay Instructions](https://github.com/Marinqazhhh/BrakeLab/blob/main/reproductions/README.md) · [Verification Script](https://github.com/Marinqazhhh/BrakeLab/blob/main/reproductions/replay.py)
+
+**[Braking Headway](https://github.com/Marinqazhhh/BrakeLab/blob/main/reproductions/headway.md) · esmini Sensitivity Study**  
+I changed the overtaking vehicle’s brake trigger from 0.7 to 1.1 seconds. Contact occurred 2.84 seconds later, but the speed difference at contact rose from 12.80 to 16.12 m/s.  
+[Closing Speed Plot](https://github.com/Marinqazhhh/BrakeLab/blob/main/reproductions/headway.svg) · [Event Data](https://github.com/Marinqazhhh/BrakeLab/blob/main/reproductions/events.csv)
+
 **[Undergraduate Thesis](https://github.com/Marinqazhhh/Undergraduate-Thesis) · Knowledge Graphs**  
 I built a knowledge graph for Chinese language textbooks using Python and Neo4j. A reconstruction shows how stable identifiers keep two poems with the same title linked to the correct authors.  
 [Graph Implementation](https://github.com/Marinqazhhh/Undergraduate-Thesis/blob/main/graph.py) · [Cypher Queries](https://github.com/Marinqazhhh/Undergraduate-Thesis/blob/main/cypher/demo.cypher)
